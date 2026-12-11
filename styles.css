@@ -747,3 +747,4 @@ html:lang(ta) .use-picks a{font-size:14px}
 @media (max-width:560px){.use-rows{grid-template-columns:1fr}}
 .use-row{grid-template-columns:1fr}
 .founder-quote blockquote p,.wordmark{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+@media (max-width:480px){.wordmark{display:none}}
