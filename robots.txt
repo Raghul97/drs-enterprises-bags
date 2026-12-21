@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.drs-bags.in/sitemap.xml
+Sitemap: https://drs-bags.in/sitemap.xml
